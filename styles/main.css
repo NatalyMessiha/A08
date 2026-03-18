@@ -1,0 +1,168 @@
+html {
+    background-color: white;
+}
+
+body {
+    width: 80%;
+    max-width: 1024px;
+    margin: 0 auto;
+    border: 3px solid #931420;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: calc(90% + .2vw);
+    line-height: 1.5;
+    background-color: #fffded;
+    box-shadow: 0 10px 18px 10px;
+}
+
+a:focus,
+a:hover {
+    font-style: italic;
+}
+
+header {
+    padding: 1.5em 0 2em;
+    border-bottom: 3px solid #931420;
+    background: linear-gradient(
+        30deg,
+        #f6bb73 0%,
+        #f6bb73 30%,
+        white 50%,
+        #f6bb73 80%,
+        #f6bb73 100%
+    );
+    line-height: 1.2;
+}
+
+header img {
+    float: left;
+    padding: 0 30px;
+    width: 100%;
+    min-width: 40px;
+    max-width: 80px;
+}
+
+header h2 {
+    font-size: 170%;
+    color: #800000;
+}
+
+header h3 {
+    font-size: 130%;
+    font-style: italic;
+}
+
+.shadow {
+    text-shadow: 2px 2px 2px #800000;
+}
+
+main {
+    clear: left;
+    display: flex;
+}
+
+aside {
+    flex-basis: 25%;
+    padding: 0 1em;
+}
+
+section {
+    flex-basis: 75%;
+    padding: 0 1em 1em;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+blockquote {
+    padding-top: .25em;
+    padding-bottom: .25em;
+}
+
+main h1 {
+    font-size: 150%;
+    color: #800000;
+}
+
+main h2 {
+    font-size: 130%;
+    color: #800000;
+}
+
+main h3 {
+    font-size: 105%;
+}
+
+blockquote {
+    font-style: italic;
+    margin-left: 2em;
+    margin-right: 2em;
+}
+
+ul {
+    padding-left: 1.25em;
+}
+
+aside h2 {
+    font-size: 130%;
+    color: #800000;
+}
+
+aside h3 {
+    font-size: 105%;
+    padding-bottom: 0;
+}
+
+aside p {
+    margin-bottom: 1em;
+}
+
+aside img {
+    width: 100%;
+    min-width: 40px;
+    max-width: 75px;
+}
+
+.featured {
+    border-top: 2px solid #800000;
+    border-bottom: 2px solid #800000;
+    padding: 1em 0;
+    margin-bottom: 1.5em;
+}
+
+.featured img {
+    width: 40%;
+    min-width: 100px;
+    max-width: 250px;
+}
+
+section img {
+    float: right;
+    margin: 0 0 1em 1em;
+}
+
+.speaker h1 {
+    color: #800000;
+}
+
+.speaker h2 {
+    color: black;
+}
+
+.speaker p {
+    padding-top: .5em;
+    padding-bottom: .5em;
+}
+
+footer {
+    background-color: #931420;
+    color: white;
+    text-align: center;
+    padding: 1em 0;
+    border-top: 3px solid #800000;
+}
+
+footer p {
+    margin: 0;
+}
